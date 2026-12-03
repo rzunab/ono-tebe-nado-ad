@@ -8,6 +8,11 @@ body {
   width: 1100px;
   margin: 0 auto;
   font-family: Raleway, sans-serif;
+  font-weight: normal;
+  background-color: #fff;
+  color: #000;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 0.2em;
 }
 
 h1,
